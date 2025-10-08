@@ -1,0 +1,2 @@
+lines = ["LT arrives at the cave", "LT: At ease soldier", "SOLDIER: Lieutenant, Dear Lord its awful in here", "LT: How?? The Army Head said it would \n\n hardly take 10 minutes to get the keys", "SOLDIER: I dunno man, but when I am in there, \n\n I find it hard to **CONTROL MYSELF**", "LT: Let me see what I can do"]
+i = 0

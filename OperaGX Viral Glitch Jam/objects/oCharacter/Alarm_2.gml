@@ -1,0 +1,1 @@
+show_text1 = false

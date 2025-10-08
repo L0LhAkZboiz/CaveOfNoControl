@@ -1,0 +1,9 @@
+is_alerted = false
+alert_dis = 700
+enemy_speed = 2
+hp = 2
+path = path_add()
+image_speed = 0
+sprite_index = sZombie1
+enemynormal = sZombie1
+enemyinverse = sZombie1Inverse

@@ -1,0 +1,5 @@
+draw_set_font(f3)
+draw_set_colour(c_white)
+draw_text(20, 20, "Aim with your mouse. Shoot using LMB")
+draw_text(20, 60, "Movement Controls will be displayed\n\non the Bottom Left of the Screen\n\nKeep an ear out for audio cues.")
+draw_text(500, 500, "Press Space to Begin")

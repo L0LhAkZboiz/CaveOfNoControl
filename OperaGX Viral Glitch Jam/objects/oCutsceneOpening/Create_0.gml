@@ -1,0 +1,2 @@
+lines = ["KING: Hey Lt. I have \n\na mission for you.", "LT: What? Isn't today my promotion?\n\nHow do I have a mission?", "ARMY HEAD: It is really quick, \n\nhardly 10 minutes of your time.", "KING: I just need you to go to this \n\ncave and retrieve 4 keys.",  "LT: Keys? Why do we need keys?", "ARMY HEAD: They are required for us to\n\nproceed with your promotion. \n\nStop asking questions and just go.", "LT: Alright, fine, damn. I'm heading out.", "LT LEAVES.", "KING: Let's hope that cave kills him.", "ARMY HEAD: Indeed."]
+i = 0
